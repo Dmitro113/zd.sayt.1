@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Напишіть автору сайту: запитання, пропозиції матеріалів, повідомлення про помилки.">
+  <title>Зворотний зв’язок — Інформатика з Дмитром Зуйковим</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header" id="site-header"></header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Шлях до сторінки"><a href="index.html">Головна</a><span aria-hidden="true"> / </span><span aria-current="page">Зворотний зв’язок</span></nav>
+        <h1>Зворотний зв’язок</h1>
+        <p>Є запитання, пропозиція чи помітили помилку? Напишіть мені.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact">
+        <div class="contact__form">
+          <form data-contact novalidate>
+            <div class="form__row">
+              <label for="name">Ім’я</label>
+              <input id="name" name="name" type="text" required autocomplete="name">
+            </div>
+            <div class="form__row form__row--two">
+              <div>
+                <label for="role">Хто ви</label>
+                <select id="role" name="role">
+                  <option>Учень / учениця</option>
+                  <option>Батьки</option>
+                  <option>Вчитель / вчителька</option>
+                  <option>Інше</option>
+                </select>
+              </div>
+              <div>
+                <label for="grade">Клас (за потреби)</label>
+                <select id="grade" name="grade">
+                  <option value="">—</option>
+                  <option>5 клас</option><option>6 клас</option><option>7 клас</option><option>8 клас</option><option>9 клас</option>
+                </select>
+              </div>
+            </div>
+            <div class="form__row">
+              <label for="topic">Тема звернення</label>
+              <select id="topic" name="topic">
+                <option value="question">Запитання</option>
+                <option value="schedule">Розклад занять</option>
+                <option value="material">Пропозиція або прохання щодо матеріалів</option>
+                <option value="bug">Помилка на сайті</option>
+                <option value="collab">Співпраця</option>
+                <option value="other">Інше</option>
+              </select>
+            </div>
+            <div class="form__row">
+              <label for="reply">Як вам відповісти (e-mail або телефон)</label>
+              <input id="reply" name="reply" type="text" autocomplete="email">
+            </div>
+            <div class="form__row">
+              <label for="message">Повідомлення</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            <button type="submit" class="btn">Підготувати лист</button>
+          </form>
+          <p class="form__note" hidden>Якщо поштова програма не відкрилася, скористайтеся кнопкою «Скопіювати текст листа» нижче й надішліть його з будь-якої пошти.</p>
+          <button type="button" class="btn btn--outline" data-copy>Скопіювати текст листа</button>
+        </div>
+
+        <aside class="contact__info">
+          <h2>Контакти</h2>
+          <p><span class="footer__label">Електронна адреса</span><a href="mailto:dimazuikov333@gmail.com">dimazuikov333@gmail.com</a></p>
+          <p><span class="footer__label">Номер телефону</span><a href="tel:+380960195325">+380 96 01 95 325</a></p>
+          <p class="contact__hint">Форма складає готовий лист і відкриває вашу поштову програму: сайт нічого не пересилає на сервер. Усе, що ви напишете, надходить прямо на пошту автора.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="site-footer"></footer>
+
+</body>
+</html>
